@@ -48,8 +48,6 @@ public class Teste {
         Facade facade = new Facade();
             facade.migrarCliente("Tito", "24360020");
 
-
-
     }
 
 }
